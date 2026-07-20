@@ -1,0 +1,1 @@
+hello this is my money clicker game i made for a project called hack club this was a starter game to get me started. there is a small problem which is the score of the money doesnt show but i will fix it shortly
